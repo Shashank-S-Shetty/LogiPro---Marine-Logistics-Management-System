@@ -1,4 +1,4 @@
-# LogiPro Dashboard
+# LogiPro - Marine Logistics Management System
 
 A comprehensive full-stack marine logistics management system built with React, TypeScript, Node.js, Express, and MySQL.
 
@@ -264,3 +264,9 @@ For support and questions:
 ---
 
 **LogiPro Dashboard** - Streamlining marine logistics management with modern web technologies.
+
+---
+
+## 👨‍💻 Author
+
+**Shashank S Shetty and Shashank H S**
